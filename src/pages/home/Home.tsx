@@ -2,12 +2,13 @@ import users from "../../data/user";
 
 
 function Home() {
+
  return (
     <div className="p-6 bg-gray-50 min-h-screen">
       <h1 className="text-3xl font-bold text-gray-800 mb-8 text-center">
         Foydalanuvchilar ro&apos;yxati salom
       </h1>
-
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-yc9kbXGxRoKRcH8IwAVyQtYN8ShNApg__OHwk091euafMsVUOtMPgM&s=10" alt="" />
       {/* Userlarni map qilib card korinishda chiqarish */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
         {users.map((user) => (
@@ -33,6 +34,7 @@ function Home() {
           </div>
         ))}
       </div>
+      <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut illum commodi id vel tempore nam beatae laboriosam quis, omnis alias.</h2>
     </div>
   );
 }
